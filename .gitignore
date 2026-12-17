@@ -1,0 +1,8 @@
+config.yaml
+Pipfile.lock
+.venv/
+exported-csvs/
+__pycache__/
+*.pyc
+.DS_Store
+logs_*.txt

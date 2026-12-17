@@ -1,0 +1,13 @@
+# instance_url should be full Plextrac instance URL i.e. https://example.plextrac.com
+instance_url: 
+username: 
+password: 
+
+# optional - set to export a SINGLE client (exact name, case-insensitive; partial names
+# work if they match only one client, otherwise you'll be asked to pick).
+# leave blank to be asked whether to export all clients or pick one.
+client_name: 
+
+# optional - stop after exporting this many reports in total (handy for a test run).
+# leave blank to be asked; press Enter at the prompt to export all reports.
+max_reports: 
